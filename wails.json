@@ -1,0 +1,13 @@
+{
+  "$schema": "https://wails.io/wails.json.schema.json",
+  "name": "t0do",
+  "outputfilename": "T0Do",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "vite --host 0.0.0.0",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "xlw",
+    "email": ""
+  }
+}
